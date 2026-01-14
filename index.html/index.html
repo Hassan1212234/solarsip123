@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<head>
+<title>Solar Sip | Hydration Powered for the Trail</title>
+
+
+<style>
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: "Segoe UI", Arial, sans-serif;
+}
+
+
+body {
+   background-color: #f4f6f8;
+   color: #222;
+   line-height: 1.6;
+}
+
+
+header {
+   background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+   color: white;
+   padding: 4rem 2rem;
+   display: flex;
+   flex-wrap: wrap;
+   align-items: center;
+   justify-content: center;
+   gap: 3rem;
+}
+
+
+header img {
+   max-width: 320px;
+   border-radius: 12px;
+   box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+
+.hero-text {
+   max-width: 500px;
+}
+
+
+.hero-text h1 {
+   font-size: 3rem;
+   margin-bottom: 1rem;
+}
+
+
+.hero-text p {
+   font-size: 1.2rem;
+   opacity: 0.95;
+}
+
+
+section {
+   padding: 4rem 2rem;
+   max-width: 1100px;
+   margin: auto;
+}
+
+
+.section-title {
+   text-align: center;
+   margin-bottom: 3rem;
+}
+
+
+.section-title h2 {
+   font-size: 2.3rem;
+}
+
+
+.features, .showcase {
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+   gap: 2rem;
+}
+
+
+.card {
+   background: white;
+   padding: 2rem;
+   border-radius: 12px;
+   box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+
+.card h3 {
+   color: #2c5364;
+   margin-bottom: 0.8rem;
+}
+
+
+.showcase img {
+   width: 100%;
+   border-radius: 14px;
+   box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+
+.pitch {
+   background: #ffffff;
+   border-left: 6px solid #2c5364;
+   padding: 3rem;
+   border-radius: 12px;
+   box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+
+table {
+   width: 100%;
+   border-collapse: collapse;
+   background: white;
+   border-radius: 12px;
+   overflow: hidden;
+   box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+
+th, td {
+   padding: 1.2rem;
+   text-align: center;
+}
+
+
+th {
+   background: #2c5364;
+   color: white;
+}
+
+
+tr:nth-child(even) {
+   background: #f4f6f8;
+}
+
+
+footer {
+   background: #0f2027;
+   color: white;
+   text-align: center;
+   padding: 2rem;
+   margin-top: 4rem;
+}
+
+
+/* Animations */
+.fade {
+   opacity: 0;
+   transform: translateY(30px);
+   transition: all 0.8s ease;
+}
+
+
+.fade.show {
+   opacity: 1;
+   transform: translateY(0);
+}
+</style>
+</head>
+
+
+<body>
+
+
+<header>
+   <img src="IMG_0120.JPG" alt="Solar Sip Backpack Worn">
+   <div class="hero-text">
+       <h1>Solar Sip</h1>
+       <p>Hydration meets innovation. 
+       Built for hikers who move farther, longer, and smarter.</p>
+   </div>
+</header>
+
+
+<section class="fade">
+   <div class="section-title">
+       <h2>Why Solar Sip?</h2>
+       <p>Purpose-built for real outdoor challenges</p>
+   </div>
+
+
+   <div class="features">
+       <div class="card">
+           <h3>Hands-Free Hydration</h3>
+           <p>Drink without stopping or unpacking — hydration stays accessible at all times.</p>
+       </div>
+
+
+       <div class="card">
+           <h3>Compact Efficiency</h3>
+           <p>Streamlined profile minimizes bulk while maintaining storage and comfort.</p>
+       </div>
+
+
+       <div class="card">
+           <h3>Durability First</h3>
+           <p>Reinforced straps and weather-resistant materials built for harsh terrain.</p>
+       </div>
+
+
+       <div class="card">
+           <h3>Multiple Sizes & Colors</h3>
+           <p>Designed for every type of hiker — from casual to extreme.</p>
+       </div>
+   </div>
+</section>
+
+
+<section class="fade">
+   <div class="section-title">
+       <h2>Product Showcase</h2>
+   </div>
+
+
+   <div class="showcase">
+       <img src="solarsip1.JPG" alt="Solar Sip Side View">
+       <img src="solarsip2.JPG" alt="Solar Sip Product Lineup">
+   </div>
+</section>
+
+
+<section class="fade">
+   <div class="section-title">
+       <h2>The Judge Pitch</h2>
+   </div>
+
+
+   <div class="pitch">
+       <p><strong>The Problem:</strong> 
+       Hikers often neglect hydration because stopping to access water disrupts momentum.</p><br>
+
+
+       <p><strong>The Solution:</strong> 
+       Solar Sip integrates hydration directly into the backpack, allowing effortless access while moving.</p><br>
+
+
+       <p><strong>The Impact:</strong> 
+       Better hydration, increased endurance, improved safety, and a smarter hiking experience.</p>
+   </div>
+</section>
+
+
+<section class="fade">
+   <div class="section-title">
+       <h2>Solar Sip vs Traditional Backpacks</h2>
+   </div>
+
+
+   <table>
+       <tr>
+           <th>Feature</th>
+           <th>Solar Sip</th>
+           <th>Traditional Backpack</th>
+       </tr>
+       <tr>
+           <td>Built-in Hydration</td>
+           <td>✔ Yes</td>
+           <td>✘ No</td>
+       </tr>
+       <tr>
+           <td>Hands-Free Drinking</td>
+           <td>✔ Yes</td>
+           <td>✘ No</td>
+       </tr>
+       <tr>
+           <td>Compact Design</td>
+           <td>✔ Optimized</td>
+           <td>✘ Bulky</td>
+       </tr>
+       <tr>
+           <td>Designed for Hiking</td>
+           <td>✔ Purpose-Built</td>
+           <td>➖ Generic</td>
+       </tr>
+   </table>
+</section>
+
+
+<footer>
+   <p>© 2026 Solar Sip • Built for the Journey</p>
+</footer>
+
+
+<script>
+const fades = document.querySelectorAll('.fade');
+
+
+window.addEventListener('scroll', () => {
+   fades.forEach(fade => {
+       const rect = fade.getBoundingClientRect();
+       if (rect.top < window.innerHeight - 100) {
+           fade.classList.add('show');
+       }
+   });
+});
+</script>
+
+
+</body>
+</html>
